@@ -1,0 +1,6 @@
+Am utilizat claude ai pentru a ma ajuta a scrie Makefileul
+In rest, am facut exact ce trebuia facut - liste, ar trebui sa explic? foarte multe definiri si alocari.
+mi-a placut tema. am subestimat totusi numarul alocarilor pentru fiecare element.
+
+citesc din fisier, caut operatiile, le aplic, operatiile functioneaza, utilizez in stackul fiecarui
+tab un nod de final ca sa nu am probleme cu finalul stacului (NULL(?) teoretic NULL, dar e de tip page...)

@@ -1,0 +1,1 @@
+This program follows algorithms that manipulate strings of ints

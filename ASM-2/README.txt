@@ -1,0 +1,1 @@
+This program follows complex asm algorithms such as palindrom words manipulation and sorting algorithms
